@@ -1,0 +1,8 @@
+fastapi==0.104.1
+   uvicorn[standard]==0.24.0
+   python-multipart==0.0.6
+   librosa==0.10.1
+   soundfile==0.12.1
+   tensorflow==2.15.0
+   numpy>=1.23.0,<2.0
+   
